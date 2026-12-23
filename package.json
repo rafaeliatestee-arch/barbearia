@@ -1,0 +1,10 @@
+{
+  "name": "retro230-barbearia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Retrô 230 Barbearia · site editorial com GSAP e solicitação de agendamento via WhatsApp",
+  "scripts": {
+    "check": "node --check dist/js/config.js && node --check dist/js/app.js && node --check dist/js/booking.js",
+    "build": "node scripts/check-site.mjs"
+  }
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181b16">
+  <meta name="description" content="Retrô 230 Barbearia em Marabá. Corte, barba, cuidado e boa prosa em um ambiente de personalidade. Escolha seu ritual e solicite seu horário pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Retrô 230 · Os bons tempos voltaram">
+  <meta property="og:description" content="O corte de hoje. A alma de sempre. Conheça a Retrô 230 Barbearia, em Marabá.">
+  <meta property="og:image" content="https://static.wixstatic.com/media/1cdfdd_b5bad0e4dea84c849ce7453c393cf277~mv2.jpg">
+  <title>Retrô 230 Barbearia · Os bons tempos voltaram</title>
+  <link rel="icon" type="image/webp" href="assets/retro230-logo-circle.webp">
+  <link rel="preload" href="assets/retro230-cut-editorial.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/booking.css">
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/booking.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","name":"Retrô 230 Barbearia","telephone":"+55 94 92100-0230","address":{"@type":"PostalAddress","streetAddress":"Av. Minas Gerais, nº 04, QD 17, SQD 05, Sala A","addressLocality":"Marabá","addressRegion":"PA","addressCountry":"BR"},"sameAs":["https://www.instagram.com/retro230barbearia/","https://www.retro230.com.br/"]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m8.2 8.2 12 12M8.2 15.8 20.2 3.8M14 14l-3-3"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18m-14 5 3 3 6-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M21 11.6a9 9 0 0 1-13.4 7.9L3 21l1.5-4.6A9 9 0 1 1 21 11.6Z"/><path d="M8 7.5c0 4.5 4 8.5 8.5 8.5l1-2.5-3-1-1 1a8 8 0 0 1-3-3l1-1-1-3Z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Retrô 230, início"><img src="assets/retro230-logo.png" alt="Retrô 230 Barbearia — desde 2020" width="771" height="465"></a>
+      <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
+        <a href="#a-casa">A casa</a><a href="#rituais">Nossos rituais</a><a href="#atmosfera">A experiência</a><a href="#encontre">Encontre a Retrô</a>
+      </nav>
+      <div class="header-actions"><button class="button button-small" data-book><svg class="icon"><use href="#i-calendar"/></svg><span>Agendar horário</span></button><button id="menu-toggle" class="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button></div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-visual" aria-hidden="true"><img class="hero-photo" src="assets/retro230-cut-editorial.webp" alt="" width="1920" height="1280" fetchpriority="high"></div>
+      <div class="hero-shade"></div><div class="grain" aria-hidden="true"></div>
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow"><span>Marabá, Pará</span><span class="eyebrow-divider">/</span><span>Desde 2020</span></p>
+        <h1 id="hero-title"><span class="hero-line"><span>OS BONS</span></span><span class="hero-line"><span>TEMPOS</span></span><span class="hero-line hero-line-accent"><span>VOLTARAM.</span></span></h1>
+        <div class="hero-copy"><p>O corte de hoje. A alma de sempre.<br>Seu estilo merece esse encontro.</p><button class="button hero-button" data-book><svg class="icon"><use href="#i-scissors"/></svg>Reserve seu momento</button></div>
+      </div>
+      <div class="hero-side-note" aria-hidden="true">TRADIÇÃO NA ESSÊNCIA. ESTILO NO PRESENTE.</div>
+      <div class="hero-seal" aria-hidden="true"><svg class="seal-ring" viewBox="0 0 160 160"><defs><path id="seal-circle" d="M80,80 m-61,0 a61,61 0 1,1 122,0 a61,61 0 1,1 -122,0"/></defs><text><textPath href="#seal-circle" textLength="380">CORTE • BARBA • BOA PROSA • RETRÔ 230 • </textPath></text></svg><svg class="seal-scissors icon"><use href="#i-scissors"/></svg></div>
+      <div class="hero-bottom container"><a class="scroll-cue" href="#a-casa"><span class="scroll-line" aria-hidden="true"></span>Vá no seu tempo. Explore.</a><span>Barbearia, como ela deve ser.</span><a href="https://www.instagram.com/retro230barbearia/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-instagram"/></svg><span>@retro230barbearia</span></a></div>
+    </section>
+
+    <div class="ribbon-clip" aria-hidden="true"><div class="marquee"><div class="marquee-track"><span>ESTILO É ATITUDE</span><svg class="icon"><use href="#i-scissors"/></svg><span class="outline-text">TRADIÇÃO É RETRÔ</span><svg class="icon"><use href="#i-scissors"/></svg><span>ESTILO É ATITUDE</span><svg class="icon"><use href="#i-scissors"/></svg><span class="outline-text">TRADIÇÃO É RETRÔ</span><svg class="icon"><use href="#i-scissors"/></svg></div></div></div>
+
+    <section class="about paper-section" id="a-casa" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <figure class="about-photo parallax-frame"><img class="parallax-image" src="assets/retro230-interior-vertical.webp" alt="Interior da Retrô 230, com mesas de sinuca, poltronas de couro e paredes de tijolo" width="675" height="1200" loading="lazy"><figcaption>UMA CASA DE PERSONALIDADE. EM MARABÁ.</figcaption></figure>
+          <div class="about-stamp" aria-hidden="true"><span>DE BOA PROSA</span><strong>E BOM<br>GOSTO.</strong><svg class="icon"><use href="#i-scissors"/></svg></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow reveal">A essência da Retrô</p>
+          <h2 id="about-title" class="section-title reveal">MAIS QUE<br>UM CORTE.<br><span class="muted-heading">SEU MOMENTO.</span></h2>
+          <p class="lead reveal">Tem coisa que o tempo<br>só faz ficar melhor.</p>
+          <p class="body-copy reveal">A conversa sem pressa. O cuidado em cada detalhe. A sensação de levantar da cadeira sendo ainda mais você.</p>
+          <p class="body-copy reveal">A Retrô 230 reúne a alma das antigas barbearias e um olhar para o seu estilo de hoje. Navalha, toalha quente e boa prosa: por aqui, tradição faz parte do ritual.</p>
+          <a class="text-link reveal" href="#rituais">Encontre o seu ritual <svg class="icon"><use href="#i-plus"/></svg></a>
+          <div class="about-signature reveal"><img src="assets/retro230-logo.png" alt="" width="771" height="465" loading="lazy"><span>Os bons tempos<br>têm endereço.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services dark-section" id="rituais" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-top"><div><p class="eyebrow reveal">O cuidado tem assinatura</p><h2 id="services-title" class="section-title reveal">ESCOLHA<br>SEU <span class="gold-text">RITUAL.</span></h2></div><p class="section-intro reveal">Do clássico ao seu próximo visual.<br>Escolha o cuidado que combina<br>com o seu momento.</p></div>
+        <div class="services-grid">
+          <figure class="service-feature reveal"><div class="service-image-wrap"><img id="service-image" src="assets/retro230-cut-editorial.webp" alt="Imagem editorial de um corte de cabelo, apresentada pela Retrô 230" width="1920" height="1280" loading="lazy"></div><figcaption><span id="service-caption">O CLÁSSICO, DO SEU JEITO.</span><svg class="icon"><use href="#i-scissors"/></svg></figcaption><span class="photo-credit">Imagem editorial do site da Retrô 230.</span></figure>
+          <div class="service-menu reveal">
+            <div class="service-tabs" role="tablist" aria-label="Categorias de serviços"><button class="is-active" role="tab" id="tab-cortes" aria-selected="true" aria-controls="service-list" data-category="cortes">Cortes</button><button role="tab" id="tab-barba" aria-selected="false" aria-controls="service-list" tabindex="-1" data-category="barba">Barba</button><button role="tab" id="tab-cuidados" aria-selected="false" aria-controls="service-list" tabindex="-1" data-category="cuidados">Cuidados</button></div>
+            <div id="service-list" role="tabpanel" aria-labelledby="tab-cortes" tabindex="0">
+              <button class="service-row" data-book="corte-social"><span class="service-copy"><span class="service-name">Corte social</span><span class="service-description">Um clássico que carrega a sua personalidade.</span></span><span class="service-price">R$ 75</span><span class="service-plus" aria-hidden="true">+</span></button>
+              <button class="service-row" data-book="degrade"><span class="service-copy"><span class="service-name">Tesoura / degradê</span><span class="service-description">Precisão nos detalhes. Presença no resultado.</span></span><span class="service-price">R$ 85</span><span class="service-plus" aria-hidden="true">+</span></button>
+              <button class="service-row" data-book="navalhado"><span class="service-copy"><span class="service-name">Navalhado</span><span class="service-description">O acabamento para um visual de atitude.</span></span><span class="service-price">R$ 95</span><span class="service-plus" aria-hidden="true">+</span></button>
+            </div>
+            <p class="price-note">Valores de referência publicados pela barbearia. Confirme valores e disponibilidade ao agendar.</p>
+            <a class="text-link text-link-light" href="https://wa.me/559492100230?text=Ol%C3%A1%2C%20Retr%C3%B4%20230!%20Gostaria%20de%20uma%20ajuda%20para%20escolher%20meu%20servi%C3%A7o." target="_blank" rel="noopener noreferrer">Na dúvida? Vamos conversar.<svg class="icon"><use href="#i-whatsapp"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience parallax-frame" id="atmosfera" aria-labelledby="experience-title">
+      <img class="experience-photo parallax-image" src="assets/retro230-interior-wide.webp" alt="Ambiente real da Retrô 230 Barbearia, com mesas de sinuca, madeira e poltronas de couro" width="1920" height="611" loading="lazy"><div class="experience-shade"></div><div class="grain" aria-hidden="true"></div>
+      <div class="experience-content container"><p class="eyebrow reveal">Entre. Sente. Sinta-se em casa.</p><h2 id="experience-title" class="experience-title">AQUI, O TEMPO<br>PASSA <span>DIFERENTE.</span></h2><div class="experience-bottom"><p class="reveal">Madeira, couro, uma partida de sinuca.<br>E uma boa história pra levar com você.</p><a class="button button-outline reveal" href="#encontre"><svg class="icon"><use href="#i-pin"/></svg>Conheça a casa</a></div></div>
+      <span class="experience-caption">RETRÔ 230 · BELO HORIZONTE · MARABÁ</span>
+    </section>
+
+    <section class="details-section paper-section" aria-labelledby="details-title">
+      <div class="container"><div class="details-heading"><div><p class="eyebrow reveal">Tem detalhes que fazem a diferença</p><h2 class="section-title reveal" id="details-title">ALMA RETRÔ.<br>ATITUDE <span class="muted-heading">ATUAL.</span></h2></div><a class="text-link reveal" href="https://www.instagram.com/retro230barbearia/" target="_blank" rel="noopener noreferrer">Acompanhe no Instagram<svg class="icon"><use href="#i-instagram"/></svg></a></div>
+        <div class="editorial-grid">
+          <figure class="editorial-card editorial-card-tall reveal"><button data-lightbox="assets/retro230-interior-vertical.webp" data-caption="A casa — ambiente real da Retrô 230, em Marabá" aria-label="Ampliar foto do ambiente da Retrô 230"><img src="assets/retro230-interior-vertical.webp" alt="Sinuca e decoração do interior da Retrô 230" width="675" height="1200" loading="lazy"><span class="image-expand" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></button><figcaption><h3>A casa.</h3><p>Um convite a desacelerar.</p></figcaption></figure>
+          <figure class="editorial-card editorial-card-offset reveal"><button data-lightbox="assets/retro230-tools-editorial.webp" data-caption="O ritual — imagem editorial apresentada no site da Retrô 230" aria-label="Ampliar imagem editorial dos instrumentos de barbearia"><img src="assets/retro230-tools-editorial.webp" alt="Navalha, pincel e instrumentos de barbearia sobre madeira, imagem editorial" width="1400" height="922" loading="lazy"><span class="image-expand" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></button><figcaption><h3>O ritual.</h3><p>O cuidado está no detalhe.</p></figcaption></figure>
+          <figure class="editorial-card reveal"><button data-lightbox="assets/retro230-cut-bw.webp" data-caption="O estilo — imagem editorial apresentada no site da Retrô 230" aria-label="Ampliar imagem editorial de corte com tesoura"><img src="assets/retro230-cut-bw.webp" alt="Detalhe em preto e branco de um corte com tesoura, imagem editorial" width="960" height="540" loading="lazy"><span class="image-expand" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></button><figcaption><h3>O estilo.</h3><p>A sua melhor versão é a sua.</p></figcaption></figure>
+        </div>
+        <p class="editorial-note">O ambiente é da nossa casa. As imagens de instrumentos e corte são referências editoriais do site da Retrô.</p>
+      </div>
+    </section>
+
+    <section class="booking-invite paper-section" aria-labelledby="invite-title"><div class="container"><div class="booking-ticket reveal"><div class="ticket-main"><p class="eyebrow">Um tempo só seu</p><h2 id="invite-title">SUA CADEIRA<br><span>TE ESPERA.</span></h2><p>Escolha seu ritual. Diga quando prefere vir.<br>O resto a gente combina numa boa conversa.</p><button class="button button-dark" data-book><svg class="icon"><use href="#i-calendar"/></svg>Montar meu agendamento</button><span class="ticket-note">Disponibilidade e valor confirmados pela equipe no WhatsApp.</span></div><div class="ticket-stub" aria-hidden="true"><img src="assets/retro230-logo.png" alt="" width="771" height="465" loading="lazy"><span>SEU PRÓXIMO<br>BOM MOMENTO</span><div class="barcode"></div><span class="stub-small">RETRÔ 230 · MARABÁ / PA</span></div></div></div></section>
+
+    <section class="visit dark-section" id="encontre" aria-labelledby="visit-title"><div class="container"><div class="visit-grid"><div class="visit-copy"><p class="eyebrow reveal">A boa prosa tem endereço</p><h2 id="visit-title" class="section-title reveal">NOS VEMOS<br>NA <span class="gold-text">RETRÔ.</span></h2><address class="reveal"><strong>Marabá, Pará</strong><span>Av. Minas Gerais, nº 04<br>QD 17, SQD 05, Sala A<br>Bairro Belo Horizonte</span></address><div class="opening-hours reveal"><svg class="icon"><use href="#i-clock"/></svg><div><strong>Segunda a sábado · 10h às 20h</strong><span>Horário publicado pela casa. Consulte feriados no WhatsApp.</span></div></div><div class="visit-links reveal"><a id="route-link" class="button" href="https://www.google.com/maps/search/?api=1&query=Retr%C3%B4230%20Barbearia%20Marab%C3%A1" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-pin"/></svg>Traçar minha rota</a><a class="contact-phone" href="https://wa.me/559492100230" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-whatsapp"/></svg>(94) 92100-0230</a></div></div><div class="visit-image reveal"><img src="assets/retro230-interior-vertical.webp" alt="Interior acolhedor da Retrô 230 Barbearia em Marabá" width="675" height="1200" loading="lazy"><div class="visit-photo-label"><svg class="icon"><use href="#i-pin"/></svg><span>O SEU PONTO DE ENCONTRO<br><strong>Belo Horizonte, Marabá.</strong></span></div></div></div>
+      <div class="faq-row"><h3 class="reveal">Antes de chegar.</h3><div class="faq-items reveal"><details><summary>Como funciona o agendamento?<span aria-hidden="true">+</span></summary><p>Escolha um serviço, indique o dia e o horário que prefere e informe seu nome. Seu pedido fica pronto para enviar pelo WhatsApp. A equipe confirma a disponibilidade e o valor antes de reservar.</p></details><details><summary>Posso pedir uma indicação de corte?<span aria-hidden="true">+</span></summary><p>Claro. Conte à equipe o que você tem em mente e como costuma cuidar do cabelo. A conversa faz parte do cuidado — e você também pode começar pelo WhatsApp.</p></details><details><summary>Vocês atendem crianças e adolescentes?<span aria-hidden="true">+</span></summary><p>A Retrô 230 atende adultos e o público infantojuvenil. Fale com a equipe para combinar o atendimento.</p></details></div></div>
+    </div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-top"><a href="#inicio" class="footer-brand"><img src="assets/retro230-logo.png" alt="Retrô 230 Barbearia" width="771" height="465" loading="lazy"></a><p>Tradição na essência.<br>Personalidade em cada detalhe.</p><a class="footer-social" href="https://www.instagram.com/retro230barbearia/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-instagram"/></svg>@retro230barbearia</a></div><div class="footer-word" aria-hidden="true">BONS TEMPOS.</div><div class="footer-bottom"><span>© <span id="current-year">2026</span> Retrô 230 Barbearia.</span><span>Feito para ir no seu tempo.</span><button id="motion-toggle" aria-pressed="false">Pausar movimento</button></div></div><div class="barber-stripe" aria-hidden="true"></div></footer>
+  <div class="mobile-booking"><span><small>O próximo bom momento</small>é seu.</span><button class="button button-small" data-book><svg class="icon"><use href="#i-calendar"/></svg>Agendar</button></div>
+  <noscript><div class="noscript-note">Para escolher seu horário, <a href="https://wa.me/559492100230" target="_blank" rel="noopener noreferrer">fale com a Retrô 230 pelo WhatsApp</a>.</div></noscript>
+</body>
+</html>
