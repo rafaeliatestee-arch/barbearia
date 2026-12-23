@@ -165,18 +165,7 @@
           });
         });
 
-        gsap.utils.toArray('.marquee-track').forEach((track, index) => {
-          gsap.fromTo(track, { xPercent: index % 2 ? -10 : 0 }, {
-            xPercent: index % 2 ? 0 : -10,
-            ease: 'none',
-            scrollTrigger: {
-              trigger: track.parentElement,
-              start: 'top bottom',
-              end: 'bottom top',
-              scrub: 0.8
-            }
-          });
-        });
+        // The V2 ribbon uses CSS looping motion on both touch and desktop.
 
         gsap.utils.toArray('.experience-title').forEach((title) => {
           gsap.to(title, {
